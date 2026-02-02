@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+whatsapp-bot/.env
+whatsapp-bot/node_modules/
+whatsapp-bot/dist/
+whatsapp-bot/.env.example
+whatsapp-bot/.env.local
